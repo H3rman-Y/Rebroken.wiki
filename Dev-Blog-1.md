@@ -1,1 +1,3 @@
-Welcome to the Rebroken wiki!
+Week 1 of actually making the game!
+
+This week mostly consisted of getting our bearings and deciding on the exact division of labour and what is being prioritized. Our main focus is getting a minimal playable product for next week. We decided that we are going to get one "loop" worth playable with 5 rounds and selecting cards, having dialogue, and affecting the meters. It was definitely more of a challenge since we didn't know what we had to do this week until rather late, but we got there in the end. We are still hoping for a little bit more actual guidance next week, and hopefully, we get some time in class to work. 
